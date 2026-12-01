@@ -5,13 +5,14 @@
   "lang": "pt-BR",
   "start_url": ".",
   "display": "standalone",
-  "background_color": "#1a1a2e",
-  "theme_color": "#B3121F",
+  "background_color": "#1E1812",
+  "theme_color": "#1E1812",
   "icons": [
     {
-      "src": "logo.png",
+      "src": "oraculo-seu-ze-pilintra-512.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any maskable"
     }
   ]
 }
